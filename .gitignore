@@ -1,0 +1,4 @@
+shortlink
+/data/
+*.json.tmp
+.DS_Store
